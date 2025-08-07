@@ -1,0 +1,408 @@
+import { BaseAgent } from './BaseAgent';
+import { AgentOrchestrator } from './AgentOrchestrator';
+import { CodeAnalysisAgent } from '../workers/CodeAnalysisAgent';
+import { TestGeneratorAgent } from '../workers/TestGeneratorAgent';
+import { SecurityScannerAgent } from '../workers/SecurityScannerAgent';
+import { ReportGeneratorAgent } from '../workers/ReportGeneratorAgent';
+import { 
+  AgentConfig, 
+  AgentType, 
+  AgentStatus 
+} from '../types/AgentTypes';
+
+interface RegisteredAgent {
+  id: string;
+  type: AgentType;
+  instance: BaseAgent;
+  capabilities: AgentCapability[];
+  status: AgentStatus;
+  lastActivity: Date;
+  metadata: {
+    version: string;
+    description: string;
+    author: string;
+    dependencies: string[];
+  };
+}
+
+interface AgentFactory {
+  type: AgentType;
+  create: (config: AgentConfig) => BaseAgent;
+  capabilities: AgentCapability[];
+  description: string;
+  version: string;
+}
+
+export class AgentRegistry {
+  private static instance: AgentRegistry;
+  private agents: Map<string, RegisteredAgent> = new Map();
+  private factories: Map<AgentType, AgentFactory> = new Map();
+  private orchestrator: AgentOrchestrator | null = null;
+
+  private constructor() {
+    this.initializeFactories();
+  }
+
+  public static getInstance(): AgentRegistry {
+    if (!AgentRegistry.instance) {
+      AgentRegistry.instance = new AgentRegistry();
+    }
+    return AgentRegistry.instance;
+  }
+
+  /**
+   * Initialize agent factories for all available agent types
+   */
+  private initializeFactories(): void {
+    // Code Analysis Agent Factory
+    this.factories.set(AgentType.CODE_ANALYZER, {
+      type: AgentType.CODE_ANALYZER,
+      create: (config: AgentConfig) => new CodeAnalysisAgent(config),
+      capabilities: [
+        AgentCapability.CODE_ANALYSIS,
+        AgentCapability.PATTERN_DETECTION,
+        AgentCapability.QUALITY_ASSESSMENT,
+        AgentCapability.ARCHITECTURE_REVIEW
+      ],
+      description: 'Performs comprehensive code quality analysis, pattern detection, and architecture review',
+      version: '1.0.0'
+    });
+
+    // Test Generator Agent Factory
+    this.factories.set(AgentType.TEST_GENERATOR, {
+      type: AgentType.TEST_GENERATOR,
+      create: (config: AgentConfig) => new TestGeneratorAgent(config),
+      capabilities: [
+        AgentCapability.TEST_GENERATION,
+        AgentCapability.COVERAGE_ANALYSIS,
+        AgentCapability.MOCK_GENERATION
+      ],
+      description: 'Automatically generates comprehensive test suites and improves test coverage',
+      version: '1.0.0'
+    });
+
+    // Security Scanner Agent Factory
+    this.factories.set(AgentType.SECURITY_SCANNER, {
+      type: AgentType.SECURITY_SCANNER,
+      create: (config: AgentConfig) => new SecurityScannerAgent(config),
+      capabilities: [
+        AgentCapability.VULNERABILITY_SCANNING,
+        AgentCapability.DEPENDENCY_AUDIT,
+        AgentCapability.SECRET_DETECTION,
+        AgentCapability.COMPLIANCE_CHECK
+      ],
+      description: 'Performs security vulnerability scanning, dependency auditing, and compliance checking',
+      version: '1.0.0'
+    });
+
+    // Report Generator Agent Factory
+    this.factories.set(AgentType.REPORT_GENERATOR, {
+      type: AgentType.REPORT_GENERATOR,
+      create: (config: AgentConfig) => new ReportGeneratorAgent(config),
+      capabilities: [
+        AgentCapability.REPORT_GENERATION,
+        AgentCapability.DATA_VISUALIZATION,
+        AgentCapability.EXECUTIVE_SUMMARY
+      ],
+      description: 'Consolidates analysis results and generates comprehensive reports in multiple formats',
+      version: '1.0.0'
+    });
+  }
+
+  /**
+   * Register an agent with the registry
+   */
+  public registerAgent(agentId: string, config: AgentConfig): RegisteredAgent | null {
+    const factory = this.factories.get(config.type);
+    if (!factory) {
+      throw new Error(`No factory found for agent type: ${config.type}`);
+    }
+
+    try {
+      const agent = factory.create(config);
+      const registeredAgent: RegisteredAgent = {
+        id: agentId,
+        type: config.type,
+        instance: agent,
+        capabilities: factory.capabilities,
+        status: AgentStatus.IDLE,
+        lastActivity: new Date(),
+        metadata: {
+          version: factory.version,
+          description: factory.description,
+          author: 'Hybrid Agentic System',
+          dependencies: this.getAgentDependencies(config.type)
+        }
+      };
+
+      this.agents.set(agentId, registeredAgent);
+      console.log(`✅ Agent registered: ${agentId} (${config.type})`);
+      
+      return registeredAgent;
+    } catch (error) {
+      console.error(`❌ Failed to register agent ${agentId}:`, error);
+      return null;
+    }
+  }
+
+  /**
+   * Get an agent by ID
+   */
+  public getAgent(agentId: string): RegisteredAgent | null {
+    return this.agents.get(agentId) || null;
+  }
+
+  /**
+   * Get all agents of a specific type
+   */
+  public getAgentsByType(type: AgentType): RegisteredAgent[] {
+    return Array.from(this.agents.values()).filter(agent => agent.type === type);
+  }
+
+  /**
+   * Get all agents with a specific capability
+   */
+  public getAgentsByCapability(capability: AgentCapability): RegisteredAgent[] {
+    return Array.from(this.agents.values()).filter(agent => 
+      agent.capabilities.includes(capability)
+    );
+  }
+
+  /**
+   * Get all registered agents
+   */
+  public getAllAgents(): RegisteredAgent[] {
+    return Array.from(this.agents.values());
+  }
+
+  /**
+   * Get available agent types
+   */
+  public getAvailableAgentTypes(): AgentType[] {
+    return Array.from(this.factories.keys());
+  }
+
+  /**
+   * Get factory information for an agent type
+   */
+  public getAgentTypeInfo(type: AgentType): AgentFactory | null {
+    return this.factories.get(type) || null;
+  }
+
+  /**
+   * Unregister an agent
+   */
+  public unregisterAgent(agentId: string): boolean {
+    const agent = this.agents.get(agentId);
+    if (agent) {
+      // Cleanup agent resources
+      if (agent.status === AgentStatus.RUNNING) {
+        agent.instance.stop();
+      }
+      
+      this.agents.delete(agentId);
+      console.log(`🗑️ Agent unregistered: ${agentId}`);
+      return true;
+    }
+    return false;
+  }
+
+  /**
+   * Update agent status
+   */
+  public updateAgentStatus(agentId: string, status: AgentStatus): void {
+    const agent = this.agents.get(agentId);
+    if (agent) {
+      agent.status = status;
+      agent.lastActivity = new Date();
+    }
+  }
+
+  /**
+   * Get agent health status
+   */
+  public getAgentHealth(agentId: string): {
+    status: AgentStatus;
+    uptime: number;
+    lastActivity: Date;
+    health: 'healthy' | 'warning' | 'critical';
+  } | null {
+    const agent = this.agents.get(agentId);
+    if (!agent) return null;
+
+    const uptime = Date.now() - agent.lastActivity.getTime();
+    let health: 'healthy' | 'warning' | 'critical' = 'healthy';
+    
+    if (uptime > 300000) { // 5 minutes
+      health = 'warning';
+    }
+    if (uptime > 900000) { // 15 minutes
+      health = 'critical';
+    }
+
+    return {
+      status: agent.status,
+      uptime,
+      lastActivity: agent.lastActivity,
+      health
+    };
+  }
+
+  /**
+   * Get registry statistics
+   */
+  public getRegistryStats(): {
+    totalAgents: number;
+    agentsByType: Record<AgentType, number>;
+    agentsByStatus: Record<AgentStatus, number>;
+    healthyAgents: number;
+    capabilities: AgentCapability[];
+  } {
+    const agents = this.getAllAgents();
+    
+    const agentsByType = agents.reduce((acc, agent) => {
+      acc[agent.type] = (acc[agent.type] || 0) + 1;
+      return acc;
+    }, {} as Record<AgentType, number>);
+
+    const agentsByStatus = agents.reduce((acc, agent) => {
+      acc[agent.status] = (acc[agent.status] || 0) + 1;
+      return acc;
+    }, {} as Record<AgentStatus, number>);
+
+    const healthyAgents = agents.filter(agent => {
+      const health = this.getAgentHealth(agent.id);
+      return health?.health === 'healthy';
+    }).length;
+
+    const capabilities = Array.from(new Set(
+      agents.flatMap(agent => agent.capabilities)
+    ));
+
+    return {
+      totalAgents: agents.length,
+      agentsByType,
+      agentsByStatus,
+      healthyAgents,
+      capabilities
+    };
+  }
+
+  /**
+   * Set the orchestrator instance
+   */
+  public setOrchestrator(orchestrator: AgentOrchestrator): void {
+    this.orchestrator = orchestrator;
+  }
+
+  /**
+   * Get the orchestrator instance
+   */
+  public getOrchestrator(): AgentOrchestrator | null {
+    return this.orchestrator;
+  }
+
+  /**
+   * Create and register a complete agent ecosystem
+   */
+  public async initializeAgentEcosystem(baseConfig: Partial<AgentConfig> = {}): Promise<{
+    codeAnalyzer: string;
+    testGenerator: string;
+    securityScanner: string;
+    reportGenerator: string;
+    orchestrator: AgentOrchestrator;
+  }> {
+    
+    const defaultConfig = {
+      maxTokens: 8192,
+      temperature: 0.3,
+      provider: 'claude',
+      ...baseConfig
+    };
+
+    // Register all core agents
+    const codeAnalyzerId = `code-analyzer-${Date.now()}`;
+    const testGeneratorId = `test-generator-${Date.now()}`;
+    const securityScannerId = `security-scanner-${Date.now()}`;
+    const reportGeneratorId = `report-generator-${Date.now()}`;
+
+    const codeAnalyzer = this.registerAgent(codeAnalyzerId, {
+      ...defaultConfig,
+      type: AgentType.CODE_ANALYZER,
+      id: codeAnalyzerId,
+      name: 'Code Analyzer',
+    });
+
+    const testGenerator = this.registerAgent(testGeneratorId, {
+      ...defaultConfig,
+      type: AgentType.TEST_GENERATOR,
+      id: testGeneratorId,
+      name: 'Test Generator',
+    });
+
+    const securityScanner = this.registerAgent(securityScannerId, {
+      ...defaultConfig,
+      type: AgentType.SECURITY_SCANNER,
+      id: securityScannerId,
+      name: 'Security Scanner',
+    });
+
+    const reportGenerator = this.registerAgent(reportGeneratorId, {
+      ...defaultConfig,
+      type: AgentType.REPORT_GENERATOR,
+      id: reportGeneratorId,
+      name: 'Report Generator',
+    });
+
+    if (!codeAnalyzer || !testGenerator || !securityScanner || !reportGenerator) {
+      throw new Error('Failed to register core agents');
+    }
+
+    // Create and configure orchestrator
+    const orchestrator = new AgentOrchestrator();
+    this.setOrchestrator(orchestrator);
+
+    console.log('🎯 Agent ecosystem initialized successfully');
+    console.log(`📊 Registry stats:`, this.getRegistryStats());
+
+    return {
+      codeAnalyzer: codeAnalyzerId,
+      testGenerator: testGeneratorId,
+      securityScanner: securityScannerId,
+      reportGenerator: reportGeneratorId,
+      orchestrator
+    };
+  }
+
+  /**
+   * Get dependencies for a specific agent type
+   */
+  private getAgentDependencies(type: AgentType): string[] {
+    const dependencies: Record<string, string[]> = {
+      [AgentType.CODE_ANALYZER]: ['@typescript-eslint/parser', 'prettier'],
+      [AgentType.TEST_GENERATOR]: ['jest', '@testing-library/react'],
+      [AgentType.SECURITY_SCANNER]: ['semver', 'crypto'],
+      [AgentType.REPORT_GENERATOR]: ['marked', 'html-pdf'],
+    };
+
+    return dependencies[type] || [];
+  }
+
+  /**
+   * Cleanup all agents and registry
+   */
+  public cleanup(): void {
+    console.log('🧹 Cleaning up agent registry...');
+    
+    for (const [_agentId, agent] of this.agents) {
+      if (agent.status === AgentStatus.RUNNING) {
+        agent.instance.stop();
+      }
+    }
+
+    this.agents.clear();
+    this.orchestrator = null;
+    
+    console.log('✅ Agent registry cleanup completed');
+  }
+} 

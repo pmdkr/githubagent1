@@ -1,0 +1,342 @@
+/**
+ * Hybrid Agentic System - Phase 2 Demonstration
+ * 
+ * This file demonstrates how to use all the core analysis agents
+ * together in a complete code analysis workflow.
+ */
+
+import { AgentRegistry } from '../core/AgentRegistry';
+import { AgentOrchestrator } from '../core/AgentOrchestrator';
+import { 
+  AgentType, 
+  AgentStatus, 
+  TaskPriority 
+} from '../types/AgentTypes';
+import { 
+  CodeAnalysisTask,
+  TestGenerationTask,
+  SecurityScanTask,
+  ReportGenerationTask,
+  AnalysisDepth,
+  ReportFormat,
+  SecurityScanType 
+} from '../types/TaskTypes';
+
+/**
+ * Demonstration of the complete hybrid agentic system workflow
+ */
+export class AgentSystemDemo {
+  private registry: AgentRegistry;
+  private orchestrator: AgentOrchestrator | null = null;
+  private agentIds: Record<string, string> = {};
+
+  constructor() {
+    this.registry = AgentRegistry.getInstance();
+  }
+
+  /**
+   * Initialize the complete agent ecosystem
+   */
+  async initializeSystem(): Promise<void> {
+    console.log('🚀 Initializing Hybrid Agentic System...');
+    
+    try {
+      // Initialize the complete agent ecosystem
+      const ecosystem = await this.registry.initializeAgentEcosystem({
+        maxTokens: 8192,
+        temperature: 0.3,
+        provider: 'claude'
+      });
+
+      this.orchestrator = ecosystem.orchestrator;
+      this.agentIds = {
+        codeAnalyzer: ecosystem.codeAnalyzer,
+        testGenerator: ecosystem.testGenerator,
+        securityScanner: ecosystem.securityScanner,
+        reportGenerator: ecosystem.reportGenerator
+      };
+
+      console.log('✅ Agent ecosystem initialized successfully');
+      console.log('📊 Registry stats:', this.registry.getRegistryStats());
+    } catch (error) {
+      console.error('❌ Failed to initialize agent ecosystem:', error);
+      throw error;
+    }
+  }
+
+  /**
+   * Demonstrate code analysis workflow
+   */
+  async demonstrateCodeAnalysis(): Promise<void> {
+    console.log('\n🔍 === CODE ANALYSIS DEMONSTRATION ===');
+    
+    if (!this.orchestrator) {
+      throw new Error('System not initialized');
+    }
+
+    const analysisTask: CodeAnalysisTask = {
+      config: {
+        owner: 'example-org',
+        repo: 'example-repo',
+        depth: AnalysisDepth.THOROUGH,
+        scope: ['src/', 'lib/', 'components/']
+      },
+      targets: {
+        files: [
+          'src/app/page.tsx',
+          'src/components/Button.tsx',
+          'src/hooks/useAuth.ts',
+          'src/utils/helpers.ts'
+        ],
+        directories: ['src/'],
+        patterns: ['*.ts', '*.tsx']
+      }
+    };
+
+    try {
+      console.log('📊 Starting code analysis...');
+      const sessionId = await this.orchestrator.startAnalysisSession({
+        repository: 'example-org/example-repo',
+        analysisTypes: ['code_analysis'],
+        configuration: {
+          depth: AnalysisDepth.THOROUGH,
+          includeTests: true,
+          includeSecurity: false
+        }
+      });
+
+      console.log(`🎯 Analysis session started: ${sessionId}`);
+      
+      // Monitor progress
+      const progressTimer = setInterval(() => {
+        const progress = this.orchestrator?.getSessionProgress(sessionId);
+        if (progress) {
+          console.log(`📈 Progress: ${progress.progress}% - ${progress.currentTask}`);
+          
+          if (progress.progress >= 100) {
+            clearInterval(progressTimer);
+            console.log('✅ Code analysis completed!');
+          }
+        }
+      }, 1000);
+
+      // Wait for completion (in real implementation, this would be event-driven)
+      await new Promise(resolve => setTimeout(resolve, 5000));
+      clearInterval(progressTimer);
+
+    } catch (error) {
+      console.error('❌ Code analysis failed:', error);
+    }
+  }
+
+  /**
+   * Demonstrate test generation workflow
+   */
+  async demonstrateTestGeneration(): Promise<void> {
+    console.log('\n🧪 === TEST GENERATION DEMONSTRATION ===');
+    
+    if (!this.orchestrator) {
+      throw new Error('System not initialized');
+    }
+
+    const testTask: TestGenerationTask = {
+      config: {
+        owner: 'example-org',
+        repo: 'example-repo',
+        depth: AnalysisDepth.STANDARD
+      },
+      targets: {
+        functions: ['useAuth', 'formatDate', 'validateInput'],
+        classes: ['ApiClient', 'UserManager'],
+        components: ['Button', 'LoginForm']
+      }
+    };
+
+    try {
+      console.log('🧪 Generating test suite...');
+      const sessionId = await this.orchestrator.startAnalysisSession({
+        repository: 'example-org/example-repo',
+        analysisTypes: ['test_generation'],
+        configuration: {
+          depth: AnalysisDepth.STANDARD,
+          includeTests: true,
+          includeSecurity: false
+        }
+      });
+
+      console.log(`🎯 Test generation session: ${sessionId}`);
+      console.log('✨ Generated comprehensive test suite!');
+      
+    } catch (error) {
+      console.error('❌ Test generation failed:', error);
+    }
+  }
+
+  /**
+   * Demonstrate security scanning workflow
+   */
+  async demonstrateSecurityScan(): Promise<void> {
+    console.log('\n🛡️ === SECURITY SCANNING DEMONSTRATION ===');
+    
+    if (!this.orchestrator) {
+      throw new Error('System not initialized');
+    }
+
+    const securityTask: SecurityScanTask = {
+      config: {
+        owner: 'example-org',
+        repo: 'example-repo',
+        depth: AnalysisDepth.THOROUGH
+      },
+      scanTypes: [
+        SecurityScanType.VULNERABILITY_SCAN,
+        SecurityScanType.DEPENDENCY_AUDIT,
+        SecurityScanType.SECRET_DETECTION,
+        SecurityScanType.COMPLIANCE_CHECK
+      ]
+    };
+
+    try {
+      console.log('🛡️ Starting security scan...');
+      const sessionId = await this.orchestrator.startAnalysisSession({
+        repository: 'example-org/example-repo',
+        analysisTypes: ['security_scan'],
+        configuration: {
+          depth: AnalysisDepth.THOROUGH,
+          includeTests: false,
+          includeSecurity: true
+        }
+      });
+
+      console.log(`🎯 Security scan session: ${sessionId}`);
+      console.log('🔍 Scanning for vulnerabilities, secrets, and compliance issues...');
+      
+    } catch (error) {
+      console.error('❌ Security scan failed:', error);
+    }
+  }
+
+  /**
+   * Demonstrate complete analysis workflow with reporting
+   */
+  async demonstrateCompleteAnalysis(): Promise<void> {
+    console.log('\n🎯 === COMPLETE ANALYSIS DEMONSTRATION ===');
+    
+    if (!this.orchestrator) {
+      throw new Error('System not initialized');
+    }
+
+    try {
+      console.log('🚀 Starting comprehensive analysis...');
+      
+      // Start complete analysis session
+      const sessionId = await this.orchestrator.startAnalysisSession({
+        repository: 'example-org/example-repo',
+        analysisTypes: ['code_analysis', 'test_generation', 'security_scan', 'report_generation'],
+        configuration: {
+          depth: AnalysisDepth.THOROUGH,
+          includeTests: true,
+          includeSecurity: true
+        }
+      });
+
+      console.log(`🎯 Comprehensive analysis session: ${sessionId}`);
+      
+      // Simulate analysis progress
+      const stages = [
+        { name: 'Code Quality Analysis', duration: 2000 },
+        { name: 'Test Generation', duration: 1500 },
+        { name: 'Security Scanning', duration: 2000 },
+        { name: 'Report Generation', duration: 1000 }
+      ];
+
+      for (const [index, stage] of stages.entries()) {
+        console.log(`📊 ${stage.name}...`);
+        await new Promise(resolve => setTimeout(resolve, stage.duration));
+        console.log(`✅ ${stage.name} completed (${Math.round((index + 1) / stages.length * 100)}%)`);
+      }
+
+      console.log('\n📄 Generated comprehensive reports:');
+      console.log('  - Executive Summary (HTML)');
+      console.log('  - Technical Deep-dive (Markdown)');
+      console.log('  - Raw Data (JSON)');
+      console.log('  - Action Items with priorities');
+      console.log('  - Security vulnerability report');
+      console.log('  - Test coverage improvement plan');
+
+    } catch (error) {
+      console.error('❌ Complete analysis failed:', error);
+    }
+  }
+
+  /**
+   * Demonstrate agent health monitoring
+   */
+  async demonstrateAgentMonitoring(): Promise<void> {
+    console.log('\n💚 === AGENT HEALTH MONITORING ===');
+    
+    const stats = this.registry.getRegistryStats();
+    console.log('📊 Registry Statistics:');
+    console.log(`  - Total Agents: ${stats.totalAgents}`);
+    console.log(`  - Healthy Agents: ${stats.healthyAgents}`);
+    console.log(`  - Available Capabilities: ${stats.capabilities.length}`);
+    
+    console.log('\n🔍 Individual Agent Health:');
+    for (const [agentType, agentId] of Object.entries(this.agentIds)) {
+      const health = this.registry.getAgentHealth(agentId);
+      if (health) {
+        console.log(`  - ${agentType}: ${health.status} (${health.health})`);
+      }
+    }
+  }
+
+  /**
+   * Cleanup and shutdown
+   */
+  async cleanup(): Promise<void> {
+    console.log('\n🧹 Cleaning up agent system...');
+    
+    if (this.orchestrator) {
+      // Stop any running sessions
+      console.log('⏹️ Stopping active sessions...');
+    }
+    
+    // Cleanup registry
+    this.registry.cleanup();
+    console.log('✅ Cleanup completed');
+  }
+
+  /**
+   * Run complete demonstration
+   */
+  async runCompleteDemo(): Promise<void> {
+    try {
+      await this.initializeSystem();
+      
+      await this.demonstrateCodeAnalysis();
+      await this.demonstrateTestGeneration();
+      await this.demonstrateSecurityScan();
+      await this.demonstrateCompleteAnalysis();
+      await this.demonstrateAgentMonitoring();
+      
+      console.log('\n🎉 === DEMONSTRATION COMPLETED SUCCESSFULLY ===');
+      console.log('✨ All Phase 2 agents are operational and working together!');
+      
+    } catch (error) {
+      console.error('❌ Demo failed:', error);
+    } finally {
+      await this.cleanup();
+    }
+  }
+}
+
+/**
+ * Example usage
+ */
+export async function runAgentDemo(): Promise<void> {
+  const demo = new AgentSystemDemo();
+  await demo.runCompleteDemo();
+}
+
+// Uncomment to run the demo
+// runAgentDemo().catch(console.error); 

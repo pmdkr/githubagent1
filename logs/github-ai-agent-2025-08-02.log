@@ -1,0 +1,804 @@
+[2025-08-02T15:34:26.776Z] [ERROR] [AGENT       ] AgentWorkflowInitializer failed to start {"error":"[\n  {\n    \"received\": \"quick\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"comprehensive\",\n      \"security\",\n      \"performance\",\n      \"code_quality\",\n      \"custom\"\n    ],\n    \"path\": [\n      \"analysisType\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'comprehensive' | 'security' | 'performance' | 'code_quality' | 'custom', received 'quick'\"\n  }\n]","stack":"ZodError: [\n  {\n    \"received\": \"quick\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"comprehensive\",\n      \"security\",\n      \"performance\",\n      \"code_quality\",\n      \"custom\"\n    ],\n    \"path\": [\n      \"analysisType\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'comprehensive' | 'security' | 'performance' | 'code_quality' | 'custom', received 'quick'\"\n  }\n]\n    at get error [as error] (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/cdf59_zod_lib_index_mjs_c127353b._.js:665:31)\n    at ZodObject.parse (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/cdf59_zod_lib_index_mjs_c127353b._.js:751:22)\n    at POST (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/[root-of-the-server]__bd204708._.js:14151:56)\n    at async AppRouteRouteModule.do (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:38782)\n    at async AppRouteRouteModule.handle (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:5:45984)\n    at async responseGenerator (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/44dab_next_f02aaa4e._.js:14988:38)\n    at async AppRouteRouteModule.handleResponse (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js:1:183725)\n    at async handleResponse (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/44dab_next_f02aaa4e._.js:15050:32)\n    at async handler (/home/shubh/Projects/Try and Test/github_ai_agent/.next/server/chunks/44dab_next_f02aaa4e._.js:15102:13)\n    at async doRender (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:1586:34)\n    at async DevServer.renderToResponseWithComponentsImpl (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:1928:13)\n    at async DevServer.renderPageComponent (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:2394:24)\n    at async DevServer.renderToResponseImpl (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:2434:32)\n    at async DevServer.pipeImpl (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:1034:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/next-server.js:393:17)\n    at async DevServer.handleRequestImpl (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/base-server.js:925:17)\n    at async /home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/dev/next-dev-server.js:398:20\n    at async Span.traceAsyncFn (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/dev/next-dev-server.js:394:24)\n    at async invokeRender (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/lib/router-server.js:239:21)\n    at async handleRequest (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/lib/router-server.js:436:24)\n    at async requestHandlerImpl (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/lib/router-server.js:464:13)\n    at async Server.requestListener (/home/shubh/Projects/Try and Test/github_ai_agent/node_modules/.pnpm/next@15.4.3_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/server/lib/start-server.js:218:13)","responseTime":47}
+[2025-08-02T15:34:26.985Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:34:26.996Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:34:27.013Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:34:27.019Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:34:27.034Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:34:27.035Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:34:27.036Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:34:56.588Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:35:26.575Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:35:56.585Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:36:26.591Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:36:56.586Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:37:26.587Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:37:56.593Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:38:26.593Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:38:56.602Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:39:26.597Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:44:21.605Z] [INFO ] [AGENT       ] 🚀 Initializing sophisticated agentic ecosystem...
+[2025-08-02T15:44:21.654Z] [INFO ] [AGENT       ] 🚀 Initializing sophisticated agentic ecosystem...
+[2025-08-02T15:44:21.627Z] [INFO ] [AGENT       ] 🤖 AI Provider initialization results {"configured":["openai"],"missing":["claude","gemini","openrouter","groq"],"failed":[],"hasValidProviders":true}
+[2025-08-02T15:44:21.711Z] [INFO ] [AGENT       ] 🤖 Agentic communication system initialized
+[2025-08-02T15:44:21.696Z] [INFO ] [AGENT       ] 🤖 AI Provider initialization results {"configured":["openai"],"missing":["claude","gemini","openrouter","groq"],"failed":[],"hasValidProviders":true}
+[2025-08-02T15:44:22.112Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:44:22.131Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.140Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.146Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.161Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.162Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:44:22.162Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:44:21.778Z] [INFO ] [AGENT       ] 🤖 Agentic communication system initialized
+[2025-08-02T15:44:22.256Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:44:22.278Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.333Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.343Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.348Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.348Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:44:22.349Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:44:22.332Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:44:22.351Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.365Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.378Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.389Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:22.389Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:44:22.390Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:44:28.366Z] [INFO ] [AGENT       ] 🚀 Initializing sophisticated agentic ecosystem...
+[2025-08-02T15:44:28.531Z] [INFO ] [AGENT       ] 🚀 Initializing sophisticated agentic ecosystem...
+[2025-08-02T15:44:28.576Z] [INFO ] [AGENT       ] 🤖 AI Provider initialization results {"configured":["openai"],"missing":["claude","gemini","openrouter","groq"],"failed":[],"hasValidProviders":true}
+[2025-08-02T15:44:28.417Z] [INFO ] [AGENT       ] 🤖 AI Provider initialization results {"configured":["openai"],"missing":["claude","gemini","openrouter","groq"],"failed":[],"hasValidProviders":true}
+[2025-08-02T15:44:28.515Z] [INFO ] [AGENT       ] 🤖 Agentic communication system initialized
+[2025-08-02T15:44:28.657Z] [INFO ] [AGENT       ] 🤖 Agentic communication system initialized
+[2025-08-02T15:44:29.228Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:44:29.236Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.241Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.256Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.267Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.268Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:44:29.269Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:44:29.497Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:44:29.529Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.538Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.542Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.566Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:44:29.568Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:44:29.568Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:47:44.129Z] [INFO ] [AGENT       ] 🚀 Initializing GitHub Agent Workflow System...
+[2025-08-02T15:47:44.374Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:47:44.378Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:47:44.381Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:47:44.385Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:47:44.390Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:47:44.391Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:47:44.391Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:47:45.842Z] [INFO ] [AGENT       ] ✅ GitHub Agent Workflow System initialized successfully {"activeAgents":4,"healthyProviders":0,"queueSize":0,"activeSessions":0}
+[2025-08-02T15:47:45.843Z] [INFO ] [AGENT       ] 🔄 Starting GitHub repository analysis {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo","branch":"main","analysisType":"code_quality","depth":"standard"}
+[2025-08-02T15:47:45.845Z] [INFO ] [AGENT       ] 🧠 SupervisorAgent initialized for intelligent analysis {"agentId":"supervisor-agent-main","model":"gpt-4o-mini"}
+[2025-08-02T15:47:45.845Z] [INFO ] [AGENT       ] 🧠 Starting intelligent repository analysis with SupervisorAgent {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T15:47:46.328Z] [WARN ] [AGENT       ] ⚠️ Intelligent analysis failed, falling back to sequential workflow {"error":"GitHub API Error: 401 Unauthorized - {\"message\":\"Bad credentials\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"401\"}"}
+[2025-08-02T15:47:46.328Z] [INFO ] [AGENT       ] 🔄 Starting sequential agentic workflow {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","analysisDepth":"standard"}
+[2025-08-02T15:47:46.329Z] [INFO ] [AGENT       ] ✅ Sequential workflow initialized {"sessionId":"seq-1754149666329-9tegxrv31","stepsCount":8,"workflow":"CrewAI-style sequential execution"}
+[2025-08-02T15:47:46.329Z] [INFO ] [AGENT       ] 🔗 Session unification: Intelligent workflow session created {"sessionId":"seq-1754149666329-9tegxrv31","format":"sequential-fallback","primaryWorkflow":"sequential","trackingConsistency":"unified-across-components","intelligentFeatures":false}
+[2025-08-02T15:47:46.330Z] [INFO ] [AGENT       ] ✅ GitHub analysis workflow started (Sequential + Agent) {"sessionId":"seq-1754149666329-9tegxrv31","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","depth":"standard","workflowType":"sequential-primary"}
+[2025-08-02T15:47:46.330Z] [INFO ] [AGENT       ] AgentWorkflowInitializer session started {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality"}
+[2025-08-02T15:47:46.338Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Repository Structure & Context Analysis","stepNumber":1,"totalSteps":8}
+[2025-08-02T15:47:46.338Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Repository Structure & Context Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:46.556Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754149666329-9tegxrv31","currentStep":"Repository Structure & Context Analysis","stepElapsed":"0s","estimatedDuration":"5s","stepProgress":"4%","overallProgress":"1%"}
+[2025-08-02T15:47:46.558Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T15:47:46.901Z] [INFO ] [AGENT       ] Real-time stream started {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T15:47:47.503Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754149666329-9tegxrv31","currentStep":"Repository Structure & Context Analysis","stepElapsed":"1s","estimatedDuration":"5s","stepProgress":"24%","overallProgress":"3%"}
+[2025-08-02T15:47:47.504Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T15:47:48.905Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754149666329-9tegxrv31","currentStep":"Repository Structure & Context Analysis","stepElapsed":"3s","estimatedDuration":"5s","stepProgress":"52%","overallProgress":"7%"}
+[2025-08-02T15:47:48.907Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T15:47:49.593Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754149666329-9tegxrv31","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":7,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/8"}
+[2025-08-02T15:47:49.746Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754149666329-9tegxrv31","currentStep":"Repository Structure & Context Analysis","stepElapsed":"3s","estimatedDuration":"5s","stepProgress":"69%","overallProgress":"9%"}
+[2025-08-02T15:47:49.747Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T15:47:50.823Z] [INFO ] [AGENT       ] 📖 Starting README context analysis {"owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T15:47:50.902Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754149666329-9tegxrv31","currentStep":"Repository Structure & Context Analysis","stepElapsed":"5s","estimatedDuration":"5s","stepProgress":"93%","overallProgress":"12%"}
+[2025-08-02T15:47:50.902Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T15:47:50.985Z] [INFO ] [AGENT       ] ✅ README context analysis completed {"owner":"Shubhx3","repo":"my-todo","hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":6}
+[2025-08-02T15:47:50.986Z] [INFO ] [AGENT       ] 📊 Repository structure & context analyzed {"totalFiles":18,"languages":["TypeScript","CSS","JavaScript","HTML"],"frameworks":["React"],"hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":["performance","testing","api","database","frontend","backend","api-design","endpoint-security","input-validation"]}
+[2025-08-02T15:47:50.988Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Repository Structure & Context Analysis","recipients":"all-agents"}
+[2025-08-02T15:47:50.988Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Repository Structure & Context Analysis","executionTime":4650}
+[2025-08-02T15:47:50.988Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Code Quality Analysis","stepNumber":2,"totalSteps":8}
+[2025-08-02T15:47:50.989Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Code Quality Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:50.989Z] [INFO ] [AGENT       ] 🔍 Starting code quality analysis with direct agent execution {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.061Z] [INFO ] [AGENT       ] ✅ Code quality analysis completed {"sessionId":"seq-1754149666329-9tegxrv31","issuesFound":0,"analysisScore":0}
+[2025-08-02T15:47:51.063Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Code Quality Analysis","recipients":"all-agents"}
+[2025-08-02T15:47:51.064Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Code Quality Analysis","executionTime":75}
+[2025-08-02T15:47:51.065Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Security Vulnerability Scan","stepNumber":3,"totalSteps":8}
+[2025-08-02T15:47:51.065Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Security Vulnerability Scan","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.066Z] [INFO ] [AGENT       ] 🛡️ Starting security vulnerability scan {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.164Z] [INFO ] [AGENT       ] ✅ Security vulnerability scan completed {"sessionId":"seq-1754149666329-9tegxrv31","vulnerabilitiesFound":0}
+[2025-08-02T15:47:51.165Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Security Vulnerability Scan","recipients":"all-agents"}
+[2025-08-02T15:47:51.165Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Security Vulnerability Scan","executionTime":100}
+[2025-08-02T15:47:51.170Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Intelligent Test Generation","stepNumber":4,"totalSteps":8}
+[2025-08-02T15:47:51.182Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Intelligent Test Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.183Z] [INFO ] [AGENT       ] 🧪 Starting test generation {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.281Z] [INFO ] [AGENT       ] ✅ Test generation completed {"sessionId":"seq-1754149666329-9tegxrv31","testsGenerated":0,"testFiles":0}
+[2025-08-02T15:47:51.282Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Intelligent Test Generation","recipients":"all-agents"}
+[2025-08-02T15:47:51.282Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Intelligent Test Generation","executionTime":112}
+[2025-08-02T15:47:51.294Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Test Validation","stepNumber":5,"totalSteps":8}
+[2025-08-02T15:47:51.308Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Test Validation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.309Z] [INFO ] [AGENT       ] ✅ Starting test validation {"sessionId":"seq-1754149666329-9tegxrv31","testsToValidate":0}
+[2025-08-02T15:47:51.310Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Test Validation","recipients":"all-agents"}
+[2025-08-02T15:47:51.310Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Test Validation","executionTime":3}
+[2025-08-02T15:47:51.312Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Syntax Validation","stepNumber":6,"totalSteps":8}
+[2025-08-02T15:47:51.312Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Syntax Validation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.313Z] [INFO ] [AGENT       ] 🔍 Starting syntax validation {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.404Z] [INFO ] [AGENT       ] ✅ Syntax validation completed {"sessionId":"seq-1754149666329-9tegxrv31","totalFiles":18,"validFiles":18,"syntaxErrors":0,"warnings":0,"score":100}
+[2025-08-02T15:47:51.416Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Syntax Validation","recipients":"all-agents"}
+[2025-08-02T15:47:51.416Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Syntax Validation","executionTime":104}
+[2025-08-02T15:47:51.420Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Dockerfile Generation","stepNumber":7,"totalSteps":8}
+[2025-08-02T15:47:51.421Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Dockerfile Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.422Z] [INFO ] [AGENT       ] 🐳 Starting Dockerfile generation {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.423Z] [INFO ] [AGENT       ] ✅ Dockerfile generation completed {"sessionId":"seq-1754149666329-9tegxrv31","baseImage":"node:18-alpine","stages":2,"hasDockerCompose":false}
+[2025-08-02T15:47:51.424Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Dockerfile Generation","recipients":"all-agents"}
+[2025-08-02T15:47:51.424Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Dockerfile Generation","executionTime":3}
+[2025-08-02T15:47:51.426Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754149666329-9tegxrv31","step":"Comprehensive Report Generation","stepNumber":8,"totalSteps":8}
+[2025-08-02T15:47:51.426Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754149666329-9tegxrv31","step":"Comprehensive Report Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T15:47:51.427Z] [INFO ] [AGENT       ] 📊 Starting final report generation {"sessionId":"seq-1754149666329-9tegxrv31","repository":"Shubhx3/my-todo"}
+[2025-08-02T15:47:51.437Z] [INFO ] [AGENT       ] ✅ Final report generation completed {"sessionId":"seq-1754149666329-9tegxrv31","reportsGenerated":3,"formats":["json","html","pdf"]}
+[2025-08-02T15:47:51.438Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754149666329-9tegxrv31","step":"Comprehensive Report Generation","recipients":"all-agents"}
+[2025-08-02T15:47:51.438Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754149666329-9tegxrv31","step":"Comprehensive Report Generation","executionTime":12}
+[2025-08-02T15:47:51.440Z] [INFO ] [AGENT       ] 📊 Workflow results aggregated {"sessionId":"seq-1754149666329-9tegxrv31","overallScore":100,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":3,"completedSteps":8}
+[2025-08-02T15:47:51.441Z] [INFO ] [AGENT       ] 🎉 Sequential workflow completed {"sessionId":"seq-1754149666329-9tegxrv31","duration":5112,"totalSteps":8,"completedSteps":8,"successRate":100}
+[2025-08-02T15:47:51.441Z] [INFO ] [AGENT       ] 📄 Session logs saved to file {"sessionId":"seq-1754149666329-9tegxrv31"}
+[2025-08-02T15:47:51.953Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754149666329-9tegxrv31","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":12,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/8"}
+[2025-08-02T15:47:52.171Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:52.903Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:53.988Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754149666329-9tegxrv31","sessionFormat":"sequential","statusFound":true,"currentStatus":"completed","progress":100,"stepProgress":"8/8"}
+[2025-08-02T15:47:54.213Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:54.812Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:54.812Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754149666329-9tegxrv31","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T15:47:54.814Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":9,"totalIssues":0,"overallScore":100,"responseTime":24}
+[2025-08-02T15:47:55.014Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:55.014Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754149666329-9tegxrv31","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T15:47:55.015Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":9,"totalIssues":0,"overallScore":100,"responseTime":8}
+[2025-08-02T15:47:55.128Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:47:55.128Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754149666329-9tegxrv31","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T15:47:55.129Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":9,"totalIssues":0,"overallScore":100,"responseTime":9}
+[2025-08-02T15:48:07.039Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:48:07.041Z] [INFO ] [AGENT       ] Generating report for download {"sessionId":"seq-1754149666329-9tegxrv31","format":"detailed-analysis","userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T15:48:07.160Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:48:07.185Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:48:07.194Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:48:07.202Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:48:07.215Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:48:07.222Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T15:48:07.223Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T15:48:07.621Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:48:07.622Z] [INFO ] [AGENT       ] Report generated successfully {"sessionId":"seq-1754149666329-9tegxrv31","format":"detailed-analysis","userId":"cmcsryb2k0000o5ms6bk9vgwy","reportSize":2254,"responseTime":593}
+[2025-08-02T15:48:08.016Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":"00","criticalIssues":0,"testsGenerated":0,"vulnerabilities":"0","recommendations":1}
+[2025-08-02T15:48:08.727Z] [INFO ] [AGENT       ] Detailed analysis data retrieved successfully {"sessionId":"seq-1754149666329-9tegxrv31","userId":"cmcsryb2k0000o5ms6bk9vgwy","totalSteps":8,"responseTime":733}
+[2025-08-02T15:48:08.944Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T15:48:08.969Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T15:48:14.055Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:48:16.910Z] [ERROR] [AGENT       ] Stream update error {"sessionId":"seq-1754149666329-9tegxrv31","error":"Invalid state: Controller is already closed"}
+[2025-08-02T15:48:44.059Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:49:14.058Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:49:44.064Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:50:14.066Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:50:44.070Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:51:14.074Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:51:44.101Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:52:14.105Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:52:44.118Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:53:14.157Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:53:44.157Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:54:14.161Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:54:44.160Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:55:14.169Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:55:44.169Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:56:14.173Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:56:44.173Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:57:14.178Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:57:44.178Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:58:14.182Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:58:44.182Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:59:14.187Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T15:59:44.186Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:00:14.190Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:00:44.190Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:01:14.193Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:01:44.193Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:02:14.194Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:02:44.194Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:03:14.325Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:03:44.325Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:04:14.332Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:04:44.332Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:05:14.335Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:05:44.347Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:06:14.352Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:06:44.352Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:07:14.357Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:07:44.358Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:08:14.363Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:08:44.362Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:09:14.365Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:09:44.364Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:10:14.368Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:10:44.367Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:11:14.372Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:11:44.371Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:12:14.373Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:12:44.372Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:13:14.376Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:13:44.376Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:14:14.381Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:14:44.385Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:15:14.385Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:15:44.384Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:16:14.390Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:16:44.389Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:17:14.393Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:17:44.393Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:18:14.399Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:18:44.398Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:19:14.402Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:19:44.402Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:20:14.404Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:20:44.405Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:21:14.408Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:21:44.408Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:22:14.412Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:22:44.411Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:23:14.414Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:23:44.414Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:24:14.418Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:24:44.417Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:25:14.421Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:25:44.420Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:26:14.423Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:26:44.423Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:27:14.424Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:27:44.424Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:28:14.428Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:28:44.428Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:29:14.431Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:29:44.431Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:30:14.435Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:30:44.435Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:31:14.439Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:31:44.439Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:32:14.443Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:32:44.443Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:33:14.448Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:33:44.447Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:34:14.451Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:34:44.451Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:35:14.454Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:35:44.454Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:36:14.459Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:36:44.459Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:37:14.465Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:37:44.464Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:38:14.469Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:38:44.469Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:39:14.472Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:39:44.472Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:40:14.476Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:40:44.476Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:41:14.480Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:41:44.480Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:42:14.485Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:42:44.484Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:43:14.489Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:43:44.489Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:44:14.493Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:44:44.493Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:45:14.497Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:45:44.497Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:46:14.503Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:46:44.502Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:47:14.505Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:47:44.505Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:48:14.511Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:48:44.509Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:49:14.513Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:49:44.513Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:50:14.514Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:50:44.514Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:51:14.518Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:51:44.518Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:52:14.522Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:52:44.522Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:53:14.525Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:53:44.524Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:54:14.529Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:54:44.529Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:55:14.532Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:55:44.532Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:56:14.536Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:56:44.537Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:57:14.542Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:57:44.541Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:58:14.546Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:58:44.546Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:59:14.550Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T16:59:44.550Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:00:14.554Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:00:44.554Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:01:14.558Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:01:44.558Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:02:14.562Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:02:44.562Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:03:14.566Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:03:44.565Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:04:14.569Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:04:44.569Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:05:14.570Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:05:44.571Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:06:14.574Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:06:44.579Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:07:14.582Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:07:44.583Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:08:14.588Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:08:44.584Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:09:14.587Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:09:44.587Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:10:14.598Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:10:44.590Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:11:14.595Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:11:44.595Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:12:14.599Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:12:44.599Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:13:14.603Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:13:44.603Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:14:14.607Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:14:44.607Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:15:14.611Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:15:44.611Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:16:14.614Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:16:44.614Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:17:14.618Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:17:44.617Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:18:14.620Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:18:44.620Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:19:14.624Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:19:44.624Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:20:14.627Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:20:44.627Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:21:14.630Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:21:44.630Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:22:14.634Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:22:44.634Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:23:14.637Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:23:44.638Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:24:14.642Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:24:44.641Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:25:14.644Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:25:44.644Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:26:14.648Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:26:44.647Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:27:14.651Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:27:44.659Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:28:14.663Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:28:44.663Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:29:14.667Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:29:44.666Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:30:14.671Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:30:44.670Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:31:14.673Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:31:44.673Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:32:14.674Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:32:35.331Z] [INFO ] [AGENT       ] 🚀 Initializing GitHub Agent Workflow System...
+[2025-08-02T17:32:35.616Z] [INFO ] [AGENT       ] Provider health check results {"providers":[["openai",true]]}
+[2025-08-02T17:32:35.620Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"code-analysis-agent","type":"code_analyzer","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T17:32:35.625Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"security-scanner-agent","type":"security_scanner","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T17:32:35.630Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"test-generator-agent","type":"test_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T17:32:35.635Z] [INFO ] [AGENT       ] 🤖 Agent initialized with agentic capabilities {"agentId":"report-generator-agent","type":"report_generator","provider":"openai","model":"gpt-4.1-mini","capabilities":{"autonomous":true,"collaborative":true,"adaptive":true,"learning":true}}
+[2025-08-02T17:32:35.636Z] [INFO ] [AGENT       ] 🤝 Agent collaboration patterns established
+[2025-08-02T17:32:35.636Z] [INFO ] [AGENT       ] ✅ Agentic ecosystem initialized successfully {"agentCount":4,"agentTypes":["code-analysis-agent","security-scanner-agent","test-generator-agent","report-generator-agent"],"agenticFeatures":["autonomous","collaborative","adaptive","learning"]}
+[2025-08-02T17:32:37.093Z] [INFO ] [AGENT       ] ✅ GitHub Agent Workflow System initialized successfully {"activeAgents":4,"healthyProviders":0,"queueSize":0,"activeSessions":0}
+[2025-08-02T17:32:37.096Z] [INFO ] [AGENT       ] 🔄 Starting GitHub repository analysis {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo","branch":"main","analysisType":"code_quality","depth":"standard"}
+[2025-08-02T17:32:37.104Z] [INFO ] [AGENT       ] 🧠 SupervisorAgent initialized for intelligent analysis {"agentId":"supervisor-agent-main","model":"gpt-4o-mini"}
+[2025-08-02T17:32:37.104Z] [INFO ] [AGENT       ] 🧠 Starting intelligent repository analysis with SupervisorAgent {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:32:37.775Z] [WARN ] [AGENT       ] ⚠️ Intelligent analysis failed, falling back to sequential workflow {"error":"GitHub API Error: 401 Unauthorized - {\"message\":\"Bad credentials\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"401\"}"}
+[2025-08-02T17:32:37.776Z] [INFO ] [AGENT       ] 🔄 Starting sequential agentic workflow {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","analysisDepth":"standard"}
+[2025-08-02T17:32:37.777Z] [INFO ] [AGENT       ] 🧩 Generating workflow steps based on analysis type {"analysisType":"code_quality","repositoryUrl":"https://github.com/Shubhx3/my-todo.git"}
+[2025-08-02T17:32:37.777Z] [INFO ] [AGENT       ] ✅ Workflow steps generated {"analysisType":"code_quality","totalSteps":3,"stepNames":["Repository Structure & Context Analysis","Code Quality Analysis","Report Generation"],"workflow":"Focused code_quality analysis"}
+[2025-08-02T17:32:37.778Z] [INFO ] [AGENT       ] ✅ Sequential workflow initialized {"sessionId":"seq-1754155957776-w1qkeea3y","stepsCount":3,"workflow":"CrewAI-style sequential execution"}
+[2025-08-02T17:32:37.778Z] [INFO ] [AGENT       ] 🔗 Session unification: Intelligent workflow session created {"sessionId":"seq-1754155957776-w1qkeea3y","format":"sequential-fallback","primaryWorkflow":"sequential","trackingConsistency":"unified-across-components","intelligentFeatures":false}
+[2025-08-02T17:32:37.779Z] [INFO ] [AGENT       ] ✅ GitHub analysis workflow started (Sequential + Agent) {"sessionId":"seq-1754155957776-w1qkeea3y","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","depth":"standard","workflowType":"sequential-primary"}
+[2025-08-02T17:32:37.779Z] [INFO ] [AGENT       ] AgentWorkflowInitializer session started {"sessionId":"seq-1754155957776-w1qkeea3y","userId":"cmcsryb2k0000o5ms6bk9vgwy","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality"}
+[2025-08-02T17:32:37.785Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Repository Structure & Context Analysis","stepNumber":1,"totalSteps":3}
+[2025-08-02T17:32:37.787Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Repository Structure & Context Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:32:38.160Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754155957776-w1qkeea3y","currentStep":"Repository Structure & Context Analysis","stepElapsed":"0s","estimatedDuration":"5s","stepProgress":"8%","overallProgress":"3%"}
+[2025-08-02T17:32:38.163Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:38.629Z] [INFO ] [AGENT       ] Real-time stream started {"sessionId":"seq-1754155957776-w1qkeea3y","userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:32:39.120Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754155957776-w1qkeea3y","currentStep":"Repository Structure & Context Analysis","stepElapsed":"1s","estimatedDuration":"5s","stepProgress":"27%","overallProgress":"9%"}
+[2025-08-02T17:32:39.124Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:40.630Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754155957776-w1qkeea3y","currentStep":"Repository Structure & Context Analysis","stepElapsed":"3s","estimatedDuration":"5s","stepProgress":"58%","overallProgress":"19%"}
+[2025-08-02T17:32:40.631Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:41.191Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754155957776-w1qkeea3y","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":19,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/3"}
+[2025-08-02T17:32:41.431Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754155957776-w1qkeea3y","currentStep":"Repository Structure & Context Analysis","stepElapsed":"4s","estimatedDuration":"5s","stepProgress":"74%","overallProgress":"25%"}
+[2025-08-02T17:32:41.432Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:42.346Z] [INFO ] [AGENT       ] 📖 Starting README context analysis {"owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:32:42.542Z] [INFO ] [AGENT       ] ✅ README context analysis completed {"owner":"Shubhx3","repo":"my-todo","hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":6}
+[2025-08-02T17:32:42.543Z] [INFO ] [AGENT       ] 📊 Repository structure & context analyzed {"totalFiles":18,"languages":["TypeScript","CSS","JavaScript","HTML"],"frameworks":["React"],"hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":["performance","testing","api","database","frontend","backend","api-design","endpoint-security","input-validation"]}
+[2025-08-02T17:32:42.545Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Repository Structure & Context Analysis","recipients":"all-agents"}
+[2025-08-02T17:32:42.545Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Repository Structure & Context Analysis","executionTime":4759}
+[2025-08-02T17:32:42.546Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Code Quality Analysis","stepNumber":2,"totalSteps":3}
+[2025-08-02T17:32:42.547Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Code Quality Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:32:42.547Z] [INFO ] [AGENT       ] 🔍 Starting code quality analysis with direct agent execution {"sessionId":"seq-1754155957776-w1qkeea3y","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:32:42.613Z] [INFO ] [AGENT       ] ✅ Code quality analysis completed {"sessionId":"seq-1754155957776-w1qkeea3y","issuesFound":0,"analysisScore":0}
+[2025-08-02T17:32:42.613Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Code Quality Analysis","recipients":"all-agents"}
+[2025-08-02T17:32:42.614Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Code Quality Analysis","executionTime":68}
+[2025-08-02T17:32:42.615Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Report Generation","stepNumber":3,"totalSteps":3}
+[2025-08-02T17:32:42.615Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Report Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:32:42.616Z] [INFO ] [AGENT       ] 📊 Starting final report generation {"sessionId":"seq-1754155957776-w1qkeea3y","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:32:42.617Z] [INFO ] [AGENT       ] ✅ Final report generation completed {"sessionId":"seq-1754155957776-w1qkeea3y","reportsGenerated":3,"formats":["json","html","pdf"]}
+[2025-08-02T17:32:42.618Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Report Generation","recipients":"all-agents"}
+[2025-08-02T17:32:42.618Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754155957776-w1qkeea3y","step":"Report Generation","executionTime":3}
+[2025-08-02T17:32:42.620Z] [INFO ] [AGENT       ] 📊 Workflow results aggregated {"sessionId":"seq-1754155957776-w1qkeea3y","overallScore":100,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":3,"completedSteps":3}
+[2025-08-02T17:32:42.620Z] [INFO ] [AGENT       ] 🎉 Sequential workflow completed {"sessionId":"seq-1754155957776-w1qkeea3y","duration":4842,"totalSteps":3,"completedSteps":3,"successRate":100}
+[2025-08-02T17:32:42.621Z] [INFO ] [AGENT       ] 📄 Session logs saved to file {"sessionId":"seq-1754155957776-w1qkeea3y"}
+[2025-08-02T17:32:42.629Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:43.860Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754155957776-w1qkeea3y","sessionFormat":"sequential","statusFound":true,"currentStatus":"completed","progress":100,"stepProgress":"3/3"}
+[2025-08-02T17:32:44.308Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:44.681Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:32:44.929Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:44.930Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754155957776-w1qkeea3y","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:32:44.931Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754155957776-w1qkeea3y","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":14}
+[2025-08-02T17:32:45.104Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:45.104Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754155957776-w1qkeea3y","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:32:45.105Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754155957776-w1qkeea3y","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":11}
+[2025-08-02T17:32:45.476Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:32:45.476Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754155957776-w1qkeea3y","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:32:45.477Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754155957776-w1qkeea3y","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":63}
+[2025-08-02T17:33:05.133Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:33:08.632Z] [ERROR] [AGENT       ] Stream update error {"sessionId":"seq-1754155957776-w1qkeea3y","error":"Invalid state: Controller is already closed"}
+[2025-08-02T17:33:14.674Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:33:35.133Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:33:44.674Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:34:05.135Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:34:14.678Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:34:35.135Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:34:44.678Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:35:05.138Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:35:14.681Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:35:35.150Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:35:44.681Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:36:05.154Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:36:14.685Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:36:35.153Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:36:44.685Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:37:05.161Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:37:14.691Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:37:35.130Z] [INFO ] [AGENT       ] 🚀 Initializing GitHub Agent Workflow System...
+[2025-08-02T17:37:35.156Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:37:36.165Z] [INFO ] [AGENT       ] 🔄 Starting GitHub repository analysis {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo","branch":"main","analysisType":"code_quality","depth":"standard"}
+[2025-08-02T17:37:36.166Z] [INFO ] [AGENT       ] 🧠 Starting intelligent repository analysis with SupervisorAgent {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:37:36.743Z] [WARN ] [AGENT       ] ⚠️ Intelligent analysis failed, falling back to sequential workflow {"error":"GitHub API Error: 401 Unauthorized - {\"message\":\"Bad credentials\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"401\"}"}
+[2025-08-02T17:37:36.743Z] [INFO ] [AGENT       ] 🔄 Starting sequential agentic workflow {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","analysisDepth":"standard"}
+[2025-08-02T17:37:36.744Z] [INFO ] [AGENT       ] 🧩 Generating workflow steps based on analysis type {"analysisType":"code_quality","repositoryUrl":"https://github.com/Shubhx3/my-todo.git"}
+[2025-08-02T17:37:36.744Z] [INFO ] [AGENT       ] ✅ Workflow steps generated {"analysisType":"code_quality","totalSteps":3,"stepNames":["Repository Structure & Context Analysis","Code Quality Analysis","Report Generation"],"workflow":"Focused code_quality analysis"}
+[2025-08-02T17:37:36.744Z] [INFO ] [AGENT       ] ✅ Sequential workflow initialized {"sessionId":"seq-1754156256744-orltcjgc4","stepsCount":3,"workflow":"CrewAI-style sequential execution"}
+[2025-08-02T17:37:36.745Z] [INFO ] [AGENT       ] 🔗 Session unification: Intelligent workflow session created {"sessionId":"seq-1754156256744-orltcjgc4","format":"sequential-fallback","primaryWorkflow":"sequential","trackingConsistency":"unified-across-components","intelligentFeatures":false}
+[2025-08-02T17:37:36.745Z] [INFO ] [AGENT       ] ✅ GitHub analysis workflow started (Sequential + Agent) {"sessionId":"seq-1754156256744-orltcjgc4","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","depth":"standard","workflowType":"sequential-primary"}
+[2025-08-02T17:37:36.746Z] [INFO ] [AGENT       ] AgentWorkflowInitializer session started {"sessionId":"seq-1754156256744-orltcjgc4","userId":"cmcsryb2k0000o5ms6bk9vgwy","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality"}
+[2025-08-02T17:37:36.752Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754156256744-orltcjgc4","step":"Repository Structure & Context Analysis","stepNumber":1,"totalSteps":3}
+[2025-08-02T17:37:36.753Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754156256744-orltcjgc4","step":"Repository Structure & Context Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:37:36.893Z] [INFO ] [AGENT       ] Real-time stream started {"sessionId":"seq-1754156256744-orltcjgc4","userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:37:38.894Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754156256744-orltcjgc4","currentStep":"Repository Structure & Context Analysis","stepElapsed":"2s","estimatedDuration":"5s","stepProgress":"44%","overallProgress":"15%"}
+[2025-08-02T17:37:38.895Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:37:39.532Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":2428,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:37:39.534Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:i20zhl:c2z6xz {"label":"cache-get-api-response:i20zhl:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:i20zhl:c2z6xz"} PERF: 0ms
+[2025-08-02T17:37:39.534Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:i20zhl:c2z6xz","totalMisses":1}
+[2025-08-02T17:37:39.544Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:i20zhl:c2z6xz","originalSize":6913,"compressedSize":1440,"compressionRatio":79.16968031245479}
+[2025-08-02T17:37:39.545Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:i20zhl:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":1}
+[2025-08-02T17:37:39.545Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:i20zhl:c2z6xz {"label":"cache-set-api-response:i20zhl:c2z6xz","duration":4,"operation":"cache-set","key":"api-response:i20zhl:c2z6xz","priority":"high"} PERF: 4ms
+[2025-08-02T17:37:39.595Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754156256744-orltcjgc4","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":15,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/3"}
+[2025-08-02T17:37:39.941Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":220,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:37:39.948Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:jyqmo7:c2z6xz {"label":"cache-get-api-response:jyqmo7:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:jyqmo7:c2z6xz"} PERF: 0ms
+[2025-08-02T17:37:39.948Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:jyqmo7:c2z6xz","totalMisses":2}
+[2025-08-02T17:37:39.954Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:jyqmo7:c2z6xz","originalSize":6913,"compressedSize":1442,"compressionRatio":79.14074931288876}
+[2025-08-02T17:37:39.955Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:jyqmo7:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":2}
+[2025-08-02T17:37:39.955Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:jyqmo7:c2z6xz {"label":"cache-set-api-response:jyqmo7:c2z6xz","duration":4,"operation":"cache-set","key":"api-response:jyqmo7:c2z6xz","priority":"high"} PERF: 4ms
+[2025-08-02T17:37:40.894Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754156256744-orltcjgc4","currentStep":"Repository Structure & Context Analysis","stepElapsed":"4s","estimatedDuration":"5s","stepProgress":"84%","overallProgress":"28%"}
+[2025-08-02T17:37:40.896Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:37:41.096Z] [INFO ] [AGENT       ] 📖 Starting README context analysis {"owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:37:41.261Z] [INFO ] [AGENT       ] ✅ README context analysis completed {"owner":"Shubhx3","repo":"my-todo","hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":6}
+[2025-08-02T17:37:41.261Z] [INFO ] [AGENT       ] 📊 Repository structure & context analyzed {"totalFiles":18,"languages":["TypeScript","CSS","JavaScript","HTML"],"frameworks":["React"],"hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":["performance","testing","api","database","frontend","backend","api-design","endpoint-security","input-validation"]}
+[2025-08-02T17:37:41.263Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754156256744-orltcjgc4","step":"Repository Structure & Context Analysis","recipients":"all-agents"}
+[2025-08-02T17:37:41.263Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754156256744-orltcjgc4","step":"Repository Structure & Context Analysis","executionTime":4511}
+[2025-08-02T17:37:41.264Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754156256744-orltcjgc4","step":"Code Quality Analysis","stepNumber":2,"totalSteps":3}
+[2025-08-02T17:37:41.264Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754156256744-orltcjgc4","step":"Code Quality Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:37:41.264Z] [INFO ] [AGENT       ] 🔍 Starting code quality analysis with direct agent execution {"sessionId":"seq-1754156256744-orltcjgc4","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:37:41.292Z] [INFO ] [AGENT       ] ✅ Code quality analysis completed {"sessionId":"seq-1754156256744-orltcjgc4","issuesFound":0,"analysisScore":0}
+[2025-08-02T17:37:41.293Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754156256744-orltcjgc4","step":"Code Quality Analysis","recipients":"all-agents"}
+[2025-08-02T17:37:41.293Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754156256744-orltcjgc4","step":"Code Quality Analysis","executionTime":29}
+[2025-08-02T17:37:41.294Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754156256744-orltcjgc4","step":"Report Generation","stepNumber":3,"totalSteps":3}
+[2025-08-02T17:37:41.295Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754156256744-orltcjgc4","step":"Report Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:37:41.295Z] [INFO ] [AGENT       ] 📊 Starting final report generation {"sessionId":"seq-1754156256744-orltcjgc4","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:37:41.296Z] [INFO ] [AGENT       ] ✅ Final report generation completed {"sessionId":"seq-1754156256744-orltcjgc4","reportsGenerated":3,"formats":["json","html","pdf"]}
+[2025-08-02T17:37:41.297Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754156256744-orltcjgc4","step":"Report Generation","recipients":"all-agents"}
+[2025-08-02T17:37:41.297Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754156256744-orltcjgc4","step":"Report Generation","executionTime":2}
+[2025-08-02T17:37:41.300Z] [INFO ] [AGENT       ] 📊 Workflow results aggregated {"sessionId":"seq-1754156256744-orltcjgc4","overallScore":100,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":3,"completedSteps":3}
+[2025-08-02T17:37:41.300Z] [INFO ] [AGENT       ] 🎉 Sequential workflow completed {"sessionId":"seq-1754156256744-orltcjgc4","duration":4556,"totalSteps":3,"completedSteps":3,"successRate":100}
+[2025-08-02T17:37:41.302Z] [INFO ] [AGENT       ] 📄 Session logs saved to file {"sessionId":"seq-1754156256744-orltcjgc4"}
+[2025-08-02T17:37:41.668Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754156256744-orltcjgc4","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":28,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/3"}
+[2025-08-02T17:37:42.900Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:37:43.413Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754156256744-orltcjgc4","sessionFormat":"sequential","statusFound":true,"currentStatus":"completed","progress":100,"stepProgress":"3/3"}
+[2025-08-02T17:37:43.501Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:37:43.502Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754156256744-orltcjgc4","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:37:43.503Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754156256744-orltcjgc4","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":15}
+[2025-08-02T17:37:44.689Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:38:05.165Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:38:06.907Z] [ERROR] [AGENT       ] Stream update error {"sessionId":"seq-1754156256744-orltcjgc4","error":"Invalid state: Controller is already closed"}
+[2025-08-02T17:38:14.693Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:38:35.159Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:38:44.692Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:39:05.162Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:39:14.695Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:39:35.162Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:39:44.694Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:40:05.167Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:40:14.697Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:40:35.176Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:40:44.697Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:41:05.182Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:41:14.700Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:41:35.181Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:41:44.700Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:42:05.184Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:42:14.703Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:42:35.184Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:42:44.703Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:43:05.188Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:43:14.706Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:43:35.188Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:43:44.068Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":431,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:43:44.073Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:xrm87m:c2z6xz {"label":"cache-get-api-response:xrm87m:c2z6xz","duration":1,"operation":"cache-get","key":"api-response:xrm87m:c2z6xz"} PERF: 1ms
+[2025-08-02T17:43:44.074Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:xrm87m:c2z6xz","totalMisses":3}
+[2025-08-02T17:43:44.157Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:xrm87m:c2z6xz","originalSize":6912,"compressedSize":1442,"compressionRatio":79.1377314814815}
+[2025-08-02T17:43:44.158Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:xrm87m:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":1}
+[2025-08-02T17:43:44.158Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:xrm87m:c2z6xz {"label":"cache-set-api-response:xrm87m:c2z6xz","duration":42,"operation":"cache-set","key":"api-response:xrm87m:c2z6xz","priority":"high"} PERF: 42ms
+[2025-08-02T17:43:44.723Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:44:05.191Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:44:08.606Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":295,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:44:08.608Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:skfavu:c2z6xz {"label":"cache-get-api-response:skfavu:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:skfavu:c2z6xz"} PERF: 0ms
+[2025-08-02T17:44:08.609Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:skfavu:c2z6xz","totalMisses":4}
+[2025-08-02T17:44:08.657Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:skfavu:c2z6xz","originalSize":6912,"compressedSize":1442,"compressionRatio":79.1377314814815}
+[2025-08-02T17:44:08.658Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:skfavu:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":2}
+[2025-08-02T17:44:08.658Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:skfavu:c2z6xz {"label":"cache-set-api-response:skfavu:c2z6xz","duration":38,"operation":"cache-set","key":"api-response:skfavu:c2z6xz","priority":"high"} PERF: 38ms
+[2025-08-02T17:44:14.733Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:44:35.195Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:44:44.726Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:45:05.204Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:45:14.730Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:45:35.200Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:45:38.228Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":true,"responseTime":1307,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:45:44.730Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:46:05.201Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:46:13.448Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":true,"responseTime":1610,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:46:14.733Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:46:24.512Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":true,"responseTime":1419,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:46:35.207Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:46:44.734Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:47:05.210Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:47:14.737Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:47:35.210Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:47:44.738Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:48:05.211Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:48:14.741Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:48:35.211Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:48:44.743Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:49:05.214Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:49:14.766Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:49:35.214Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:49:44.756Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:50:05.236Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:50:14.758Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:50:35.236Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:50:44.758Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:50:52.985Z] [INFO ] [API         ] File content fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"src/components/Search.tsx","size":293,"language":"typescript","lineCount":13,"responseTime":219,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:50:57.377Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:50:57.378Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754156256744-orltcjgc4","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:50:57.379Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754156256744-orltcjgc4","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":16}
+[2025-08-02T17:51:05.251Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:51:14.761Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:51:35.241Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:51:44.762Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:52:05.244Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:52:14.764Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:52:35.245Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:52:44.766Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:53:05.248Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:53:14.769Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:53:35.248Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:53:44.769Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:53:55.001Z] [INFO ] [AGENT       ] 🚀 Initializing GitHub Agent Workflow System...
+[2025-08-02T17:53:55.866Z] [INFO ] [AGENT       ] 🔄 Starting GitHub repository analysis {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo","branch":"main","analysisType":"code_quality","depth":"standard"}
+[2025-08-02T17:53:55.867Z] [INFO ] [AGENT       ] 🧠 Starting intelligent repository analysis with SupervisorAgent {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:53:56.414Z] [WARN ] [AGENT       ] ⚠️ Intelligent analysis failed, falling back to sequential workflow {"error":"GitHub API Error: 401 Unauthorized - {\"message\":\"Bad credentials\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"401\"}"}
+[2025-08-02T17:53:56.415Z] [INFO ] [AGENT       ] 🔄 Starting sequential agentic workflow {"repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","analysisDepth":"standard"}
+[2025-08-02T17:53:56.415Z] [INFO ] [AGENT       ] 🧩 Generating workflow steps based on analysis type {"analysisType":"code_quality","repositoryUrl":"https://github.com/Shubhx3/my-todo.git"}
+[2025-08-02T17:53:56.416Z] [INFO ] [AGENT       ] ✅ Workflow steps generated {"analysisType":"code_quality","totalSteps":3,"stepNames":["Repository Structure & Context Analysis","Code Quality Analysis","Report Generation"],"workflow":"Focused code_quality analysis"}
+[2025-08-02T17:53:56.416Z] [INFO ] [AGENT       ] ✅ Sequential workflow initialized {"sessionId":"seq-1754157236415-ehhz7z7x1","stepsCount":3,"workflow":"CrewAI-style sequential execution"}
+[2025-08-02T17:53:56.416Z] [INFO ] [AGENT       ] 🔗 Session unification: Intelligent workflow session created {"sessionId":"seq-1754157236415-ehhz7z7x1","format":"sequential-fallback","primaryWorkflow":"sequential","trackingConsistency":"unified-across-components","intelligentFeatures":false}
+[2025-08-02T17:53:56.417Z] [INFO ] [AGENT       ] ✅ GitHub analysis workflow started (Sequential + Agent) {"sessionId":"seq-1754157236415-ehhz7z7x1","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality","depth":"standard","workflowType":"sequential-primary"}
+[2025-08-02T17:53:56.417Z] [INFO ] [AGENT       ] AgentWorkflowInitializer session started {"sessionId":"seq-1754157236415-ehhz7z7x1","userId":"cmcsryb2k0000o5ms6bk9vgwy","repositoryUrl":"https://github.com/Shubhx3/my-todo.git","analysisType":"code_quality"}
+[2025-08-02T17:53:56.422Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Repository Structure & Context Analysis","stepNumber":1,"totalSteps":3}
+[2025-08-02T17:53:56.423Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Repository Structure & Context Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:53:56.530Z] [INFO ] [AGENT       ] Real-time stream started {"sessionId":"seq-1754157236415-ehhz7z7x1","userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:53:56.580Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":true,"responseTime":1588,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:53:57.957Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":true,"responseTime":1243,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:53:58.531Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754157236415-ehhz7z7x1","currentStep":"Repository Structure & Context Analysis","stepElapsed":"2s","estimatedDuration":"5s","stepProgress":"43%","overallProgress":"14%"}
+[2025-08-02T17:53:58.531Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:53:59.642Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754157236415-ehhz7z7x1","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":14,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/3"}
+[2025-08-02T17:54:00.531Z] [DEBUG] [AGENT       ] Real-time progress calculation {"sessionId":"seq-1754157236415-ehhz7z7x1","currentStep":"Repository Structure & Context Analysis","stepElapsed":"4s","estimatedDuration":"5s","stepProgress":"83%","overallProgress":"28%"}
+[2025-08-02T17:54:00.531Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:54:00.784Z] [INFO ] [AGENT       ] 📖 Starting README context analysis {"owner":"Shubhx3","repo":"my-todo"}
+[2025-08-02T17:54:00.932Z] [INFO ] [AGENT       ] ✅ README context analysis completed {"owner":"Shubhx3","repo":"my-todo","hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":6}
+[2025-08-02T17:54:00.933Z] [INFO ] [AGENT       ] 📊 Repository structure & context analyzed {"totalFiles":18,"languages":["TypeScript","CSS","JavaScript","HTML"],"frameworks":["React"],"hasReadme":true,"projectType":"api","complexity":"simple","focusAreas":["performance","testing","api","database","frontend","backend","api-design","endpoint-security","input-validation"]}
+[2025-08-02T17:54:00.935Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Repository Structure & Context Analysis","recipients":"all-agents"}
+[2025-08-02T17:54:00.935Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Repository Structure & Context Analysis","executionTime":4512}
+[2025-08-02T17:54:00.936Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Code Quality Analysis","stepNumber":2,"totalSteps":3}
+[2025-08-02T17:54:00.937Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Code Quality Analysis","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:54:00.937Z] [INFO ] [AGENT       ] 🔍 Starting code quality analysis with direct agent execution {"sessionId":"seq-1754157236415-ehhz7z7x1","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:54:00.968Z] [INFO ] [AGENT       ] ✅ Code quality analysis completed {"sessionId":"seq-1754157236415-ehhz7z7x1","issuesFound":0,"analysisScore":0}
+[2025-08-02T17:54:00.969Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Code Quality Analysis","recipients":"all-agents"}
+[2025-08-02T17:54:00.969Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Code Quality Analysis","executionTime":33}
+[2025-08-02T17:54:00.972Z] [INFO ] [AGENT       ] 🚀 Executing sequential step {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Report Generation","stepNumber":3,"totalSteps":3}
+[2025-08-02T17:54:00.972Z] [INFO ] [AGENT       ] 🧠 Agentic decision made {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Report Generation","decision":"standard-approach","reasoning":"Using standard workflow approach"}
+[2025-08-02T17:54:00.973Z] [INFO ] [AGENT       ] 📊 Starting final report generation {"sessionId":"seq-1754157236415-ehhz7z7x1","repository":"Shubhx3/my-todo"}
+[2025-08-02T17:54:00.974Z] [INFO ] [AGENT       ] ✅ Final report generation completed {"sessionId":"seq-1754157236415-ehhz7z7x1","reportsGenerated":3,"formats":["json","html","pdf"]}
+[2025-08-02T17:54:00.975Z] [INFO ] [AGENT       ] 📤 Shared step results with agents {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Report Generation","recipients":"all-agents"}
+[2025-08-02T17:54:00.975Z] [INFO ] [AGENT       ] ✅ Sequential step completed {"sessionId":"seq-1754157236415-ehhz7z7x1","step":"Report Generation","executionTime":3}
+[2025-08-02T17:54:00.976Z] [INFO ] [AGENT       ] 📊 Workflow results aggregated {"sessionId":"seq-1754157236415-ehhz7z7x1","overallScore":100,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":3,"completedSteps":3}
+[2025-08-02T17:54:00.977Z] [INFO ] [AGENT       ] 🎉 Sequential workflow completed {"sessionId":"seq-1754157236415-ehhz7z7x1","duration":4561,"totalSteps":3,"completedSteps":3,"successRate":100}
+[2025-08-02T17:54:00.977Z] [INFO ] [AGENT       ] 📄 Session logs saved to file {"sessionId":"seq-1754157236415-ehhz7z7x1"}
+[2025-08-02T17:54:01.253Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754157236415-ehhz7z7x1","sessionFormat":"sequential","statusFound":true,"currentStatus":"running","progress":28,"currentStep":"Repository Structure & Context Analysis","stepProgress":"0/3"}
+[2025-08-02T17:54:02.532Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:54:03.221Z] [DEBUG] [AGENT       ] Stream status update {"sessionId":"seq-1754157236415-ehhz7z7x1","sessionFormat":"sequential","statusFound":true,"currentStatus":"completed","progress":100,"stepProgress":"3/3"}
+[2025-08-02T17:54:03.331Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T17:54:03.332Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754157236415-ehhz7z7x1","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T17:54:03.332Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754157236415-ehhz7z7x1","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":8}
+[2025-08-02T17:54:05.252Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:54:14.772Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:54:15.380Z] [INFO ] [API         ] File content fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"index.html","size":366,"language":"html","lineCount":14,"responseTime":218,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:54:26.476Z] [INFO ] [API         ] File content fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"src/main.tsx","size":230,"language":"typescript","lineCount":11,"responseTime":218,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:54:26.531Z] [ERROR] [AGENT       ] Stream update error {"sessionId":"seq-1754157236415-ehhz7z7x1","error":"Invalid state: Controller is already closed"}
+[2025-08-02T17:54:35.251Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:54:37.235Z] [INFO ] [API         ] File content fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"src/App.tsx","size":2654,"language":"typescript","lineCount":92,"responseTime":195,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T17:54:44.771Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:55:05.256Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:55:14.774Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:55:35.255Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:55:44.774Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:56:05.258Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:56:14.776Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:56:35.259Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:56:44.777Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:57:05.259Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:57:14.779Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:57:35.259Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:57:44.779Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:58:05.262Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:58:14.781Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:58:35.261Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:58:44.781Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:59:05.264Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:59:14.784Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:59:35.264Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T17:59:44.785Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:00:05.266Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:00:14.787Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:00:35.266Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:00:44.787Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:01:05.269Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:01:14.789Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:01:35.270Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:01:44.788Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:02:05.271Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:02:14.791Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:02:35.271Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:02:44.791Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:03:05.274Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:03:14.794Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:03:35.274Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:03:44.794Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:04:05.282Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:04:14.796Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:04:35.278Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:04:44.796Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:05:05.281Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:05:14.799Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:05:35.282Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:05:44.799Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:06:05.284Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:06:14.801Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:06:35.284Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:06:44.801Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:07:05.286Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:07:14.804Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:07:35.286Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:07:44.804Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:08:05.289Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:08:14.806Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:08:35.289Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:08:44.805Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:09:05.293Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:09:14.808Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:09:35.314Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:09:44.808Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:10:05.320Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:10:14.811Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:10:35.318Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:10:44.811Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:11:05.321Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:11:14.813Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:11:35.321Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:11:44.813Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:12:05.333Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:12:14.813Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:12:17.812Z] [INFO ] [AGENT       ] 📊 Sequential results aggregated for UI {"overallScore":85,"issuesFound":0,"criticalIssues":0,"testsGenerated":0,"vulnerabilities":0,"recommendations":1}
+[2025-08-02T18:12:17.813Z] [INFO ] [AGENT       ] 🎯 Found aggregated sequential workflow results {"sessionId":"seq-1754157236415-ehhz7z7x1","overallScore":100,"issuesFound":0,"vulnerabilities":0,"testsGenerated":0}
+[2025-08-02T18:12:17.814Z] [INFO ] [AGENT       ] Analysis results retrieved successfully {"sessionId":"seq-1754157236415-ehhz7z7x1","userId":"cmcsryb2k0000o5ms6bk9vgwy","agentCount":4,"totalIssues":0,"overallScore":100,"responseTime":16}
+[2025-08-02T18:12:35.323Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:12:44.815Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:13:05.324Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:13:14.817Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:13:35.324Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:13:44.817Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:14:05.327Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:14:14.819Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:14:35.327Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:14:44.819Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:15:05.330Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:15:14.820Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:15:29.798Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":365,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:29.827Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:orfih7:c2z6xz {"label":"cache-get-api-response:orfih7:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:orfih7:c2z6xz"} PERF: 0ms
+[2025-08-02T18:15:29.828Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:orfih7:c2z6xz","totalMisses":5}
+[2025-08-02T18:15:29.866Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:orfih7:c2z6xz","originalSize":6912,"compressedSize":1444,"compressionRatio":79.1087962962963}
+[2025-08-02T18:15:29.906Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:orfih7:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":1}
+[2025-08-02T18:15:29.907Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:orfih7:c2z6xz {"label":"cache-set-api-response:orfih7:c2z6xz","duration":58,"operation":"cache-set","key":"api-response:orfih7:c2z6xz","priority":"high"} PERF: 58ms
+[2025-08-02T18:15:31.418Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":false,"responseTime":256,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:31.459Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":376,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:31.460Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:o3j2j9:c2z6xz {"label":"cache-get-api-response:o3j2j9:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:o3j2j9:c2z6xz"} PERF: 0ms
+[2025-08-02T18:15:31.460Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:o3j2j9:c2z6xz","totalMisses":6}
+[2025-08-02T18:15:31.467Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:o3j2j9:c2z6xz","originalSize":6913,"compressedSize":1445,"compressionRatio":79.09735281353971}
+[2025-08-02T18:15:31.467Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:o3j2j9:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":2}
+[2025-08-02T18:15:31.467Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:o3j2j9:c2z6xz {"label":"cache-set-api-response:o3j2j9:c2z6xz","duration":3,"operation":"cache-set","key":"api-response:o3j2j9:c2z6xz","priority":"high"} PERF: 3ms
+[2025-08-02T18:15:32.844Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":377,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:32.845Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:6lmwkq:c2z6xz {"label":"cache-get-api-response:6lmwkq:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:6lmwkq:c2z6xz"} PERF: 0ms
+[2025-08-02T18:15:32.845Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:6lmwkq:c2z6xz","totalMisses":7}
+[2025-08-02T18:15:32.879Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:6lmwkq:c2z6xz","originalSize":6913,"compressedSize":1443,"compressionRatio":79.12628381310574}
+[2025-08-02T18:15:32.879Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:6lmwkq:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":3}
+[2025-08-02T18:15:32.880Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:6lmwkq:c2z6xz {"label":"cache-set-api-response:6lmwkq:c2z6xz","duration":4,"operation":"cache-set","key":"api-response:6lmwkq:c2z6xz","priority":"high"} PERF: 4ms
+[2025-08-02T18:15:32.958Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":false,"responseTime":365,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:33.544Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":false,"responseTime":173,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:15:35.330Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:15:44.821Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:16:05.333Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:16:14.824Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:16:35.332Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:16:44.850Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:16:55.137Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":272,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:16:55.138Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:8li9a:c2z6xz {"label":"cache-get-api-response:8li9a:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:8li9a:c2z6xz"} PERF: 0ms
+[2025-08-02T18:16:55.138Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:8li9a:c2z6xz","totalMisses":8}
+[2025-08-02T18:16:55.154Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:8li9a:c2z6xz","originalSize":6912,"compressedSize":1444,"compressionRatio":79.1087962962963}
+[2025-08-02T18:16:55.155Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:8li9a:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":4}
+[2025-08-02T18:16:55.155Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:8li9a:c2z6xz {"label":"cache-set-api-response:8li9a:c2z6xz","duration":7,"operation":"cache-set","key":"api-response:8li9a:c2z6xz","priority":"high"} PERF: 7ms
+[2025-08-02T18:16:55.642Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":false,"responseTime":231,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:16:55.653Z] [INFO ] [API         ] Repository data fetched successfully {"owner":"Shubhx3","repo":"my-todo","responseTime":324,"responseSize":6681,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:16:55.654Z] [INFO ] [PERFORMANCE ] Performance: cache-get-api-response:2mvage:c2z6xz {"label":"cache-get-api-response:2mvage:c2z6xz","duration":0,"operation":"cache-get","key":"api-response:2mvage:c2z6xz"} PERF: 0ms
+[2025-08-02T18:16:55.654Z] [DEBUG] [CACHE       ] Cache miss {"key":"api-response:2mvage:c2z6xz","totalMisses":9}
+[2025-08-02T18:16:55.691Z] [DEBUG] [CACHE       ] Cache compression applied {"key":"api-response:2mvage:c2z6xz","originalSize":6912,"compressedSize":1445,"compressionRatio":79.0943287037037}
+[2025-08-02T18:16:55.691Z] [INFO ] [CACHE       ] Cache entry stored {"key":"api-response:2mvage:c2z6xz","compressed":true,"priority":"high","ttl":300000,"tags":2,"cacheSize":5}
+[2025-08-02T18:16:55.692Z] [INFO ] [PERFORMANCE ] Performance: cache-set-api-response:2mvage:c2z6xz {"label":"cache-set-api-response:2mvage:c2z6xz","duration":4,"operation":"cache-set","key":"api-response:2mvage:c2z6xz","priority":"high"} PERF: 4ms
+[2025-08-02T18:16:56.146Z] [INFO ] [API         ] Repository structure fetched successfully {"owner":"Shubhx3","repo":"my-todo","path":"/","itemCount":13,"recursive":false,"responseTime":168,"userId":"cmcsryb2k0000o5ms6bk9vgwy"}
+[2025-08-02T18:17:05.333Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:17:14.835Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:17:35.334Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:17:44.844Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:18:05.338Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:18:14.844Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:18:35.337Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:18:44.843Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:19:05.341Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+[2025-08-02T18:19:14.845Z] [INFO ] [PERFORMANCE ] Metrics aggregated {"apiRequests":0,"cacheHitRate":0,"agentAnalyses":0,"activeUsers":0,"memoryUsage":0}
+                                                                                                                                                          

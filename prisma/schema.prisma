@@ -1,0 +1,431 @@
+// GitHub AI Agent - Comprehensive Database Schema
+// Optimized for multi-agent AI system with full analytics and monitoring
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["typedSql"]
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ================================
+// AUTHENTICATION & USER MANAGEMENT
+// ================================
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String  @map("user_id")
+  type              String
+  provider          String
+  providerAccountId String  @map("provider_account_id")
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique @map("session_token")
+  userId       String   @map("user_id")
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String?   @unique
+  emailVerified DateTime? @map("email_verified")
+  image         String?
+  
+  // GitHub specific fields
+  githubId      Int?      @unique @map("github_id")
+  githubLogin   String?   @unique @map("github_login")
+  
+  // User preferences
+  preferences   Json?
+  
+  // Subscription and usage
+  subscriptionTier String @default("free") @map("subscription_tier")
+  usageQuota       Int    @default(100)   @map("usage_quota")
+  usageUsed        Int    @default(0)     @map("usage_used")
+  
+  // Timestamps
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  lastActiveAt DateTime? @map("last_active_at")
+
+  // Relations
+  accounts            Account[]
+  sessions            Session[]
+  analysisProjects    AnalysisProject[]
+  analysisSessions    AnalysisSession[]
+  providerUsageStats  ProviderUsageStats[]
+  
+  @@map("users")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verificationtokens")
+}
+
+// ================================
+// REPOSITORY & PROJECT MANAGEMENT
+// ================================
+
+model AnalysisProject {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  
+  // GitHub repository info
+  githubOwner String   @map("github_owner")
+  githubRepo  String   @map("github_repo")
+  githubUrl   String   @map("github_url")
+  
+  // Project metadata
+  language        String?
+  framework       String?
+  size           String?   // small, medium, large, enterprise
+  complexity     String?   // simple, moderate, complex
+  hasTests       Boolean   @default(false) @map("has_tests")
+  hasDocumentation Boolean @default(false) @map("has_documentation")
+  
+  // Configuration
+  analysisConfig Json?     @map("analysis_config")
+  
+  // Status and stats
+  status         String   @default("active") // active, archived, deleted
+  totalSessions  Int      @default(0) @map("total_sessions")
+  lastAnalyzedAt DateTime? @map("last_analyzed_at")
+  
+  // Ownership
+  userId    String @map("user_id")
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Timestamps
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  analysisSessions AnalysisSession[]
+  
+  @@unique([userId, githubOwner, githubRepo])
+  @@index([userId, status])
+  @@index([githubOwner, githubRepo])
+  @@map("analysis_projects")
+}
+
+// ================================
+// AI AGENT ORCHESTRATION
+// ================================
+
+model AnalysisSession {
+  id        String   @id @default(cuid())
+  
+  // Session metadata
+  name           String?
+  description    String?
+  analysisType   String   @default("comprehensive") @map("analysis_type")
+  analysisDepth  String   @default("thorough") @map("analysis_depth")
+  
+  // Configuration
+  config         Json? 
+  
+  // Status tracking
+  status         String   @default("initializing") // initializing, running, completed, failed, cancelled
+  progress       Float    @default(0)
+  
+  // Timing
+  startTime      DateTime @default(now()) @map("start_time")
+  endTime        DateTime? @map("end_time")
+  estimatedDuration Int? @map("estimated_duration") // in seconds
+  
+  // Results summary
+  totalTasks     Int      @default(0) @map("total_tasks")
+  completedTasks Int      @default(0) @map("completed_tasks")
+  failedTasks    Int      @default(0) @map("failed_tasks")
+  
+  // Cost tracking
+  totalCost      Float    @default(0) @map("total_cost")
+  totalTokens    Int      @default(0) @map("total_tokens")
+  
+  // Relations
+  projectId String @map("project_id")
+  project   AnalysisProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  
+  userId    String @map("user_id")
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Timestamps
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  agentTasks      AgentTask[]
+  analysisResults AnalysisResult[]
+  
+  @@index([userId, status])
+  @@index([projectId, status])
+  @@index([status, startTime])
+  @@map("analysis_sessions")
+}
+
+model AgentTask {
+  id          String   @id @default(cuid())
+  
+  // Task metadata
+  type        String   // code_analysis, test_generation, security_scan, report_generation
+  priority    Int      @default(2) // 1=low, 2=medium, 3=high, 4=critical
+  payload     Json?
+  
+  // Dependencies
+  dependencies Json     @default("[]")
+  
+  // Assignment
+  assignedAgent String? @map("assigned_agent")
+  agentProvider String? @map("agent_provider")
+  agentModel    String? @map("agent_model")
+  
+  // Status and progress
+  status      String   @default("pending") // pending, running, completed, failed, cancelled
+  progress    Float    @default(0)
+  
+  // Timing
+  startTime   DateTime? @map("start_time")
+  endTime     DateTime? @map("end_time")
+  
+  // Results
+  result      Json?
+  error       String?
+  
+  // Cost tracking
+  tokensUsed  Int      @default(0) @map("tokens_used")
+  cost        Float    @default(0)
+  
+  // Relations
+  sessionId   String @map("session_id")
+  session     AnalysisSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  
+  // Timestamps
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  
+  @@index([sessionId, status])
+  @@index([type, status])
+  @@index([assignedAgent, status])
+  @@map("agent_tasks")
+}
+
+// ================================
+// ANALYSIS RESULTS & FINDINGS
+// ================================
+
+model AnalysisResult {
+  id          String   @id @default(cuid())
+  
+  // Result metadata
+  type        String   // code_quality, security_issues, test_coverage, performance, documentation
+  category    String   // error, warning, info, suggestion
+  severity    String   // critical, high, medium, low
+  
+  // Finding details
+  title       String
+  description String
+  file        String?
+  line        Int?
+  column      Int?
+  
+  // Code context
+  codeSnippet String? @map("code_snippet")
+  suggestion  String?
+  
+  // Metadata
+  ruleId      String? @map("rule_id")
+  framework   String?
+  language    String?
+  
+  // Confidence and impact
+  confidence  Float    @default(1.0) // 0.0 to 1.0
+  impact      String?  // high, medium, low
+  effort      String?  // easy, moderate, hard
+  
+  // Fix information
+  fixable     Boolean  @default(false)
+  fixSuggestion String? @map("fix_suggestion")
+  
+  // Additional data
+  data        Json?
+  
+  // Relations
+  sessionId   String @map("session_id")
+  session     AnalysisSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  
+  // Timestamps
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  @@index([sessionId, type])
+  @@index([type, severity])
+  @@index([file, line])
+  @@map("analysis_results")
+}
+
+// ================================
+// AI PROVIDER MANAGEMENT
+// ================================
+
+model ProviderUsageStats {
+  id          String   @id @default(cuid())
+  
+  // Provider info
+  provider    String   // claude, openai, gemini, openrouter, groq
+  model       String
+  
+  // Usage metrics
+  requestCount    Int     @default(0) @map("request_count")
+  successCount    Int     @default(0) @map("success_count")
+  errorCount      Int     @default(0) @map("error_count")
+  
+  // Token usage
+  totalTokens     Int     @default(0) @map("total_tokens")
+  promptTokens    Int     @default(0) @map("prompt_tokens")
+  completionTokens Int    @default(0) @map("completion_tokens")
+  
+  // Cost tracking
+  totalCost       Float   @default(0) @map("total_cost")
+  
+  // Performance metrics
+  avgLatency      Float   @default(0) @map("avg_latency") // in milliseconds
+  minLatency      Float   @default(0) @map("min_latency")
+  maxLatency      Float   @default(0) @map("max_latency")
+  
+  // Time period (for aggregation)
+  date            DateTime @default(now())
+  period          String   @default("daily") // hourly, daily, weekly, monthly
+  
+  // Relations
+  userId          String @map("user_id")
+  user            User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, provider, model, date, period])
+  @@index([userId, date])
+  @@index([provider, date])
+  @@map("provider_usage_stats")
+}
+
+// ================================
+// SYSTEM MONITORING & METRICS
+// ================================
+
+model SystemMetrics {
+  id          String   @id @default(cuid())
+  
+  // Metric metadata
+  metricType  String   @map("metric_type") // performance, usage, error, health
+  name        String
+  value       Float
+  unit        String?
+  
+  // Context
+  category    String?
+  source      String?  // agent_id, provider, system
+  
+  // Additional data
+  metadata    Json?
+  
+  // Timestamps
+  timestamp   DateTime @default(now())
+  
+  @@index([metricType, timestamp])
+  @@index([name, timestamp])
+  @@map("system_metrics")
+}
+
+model ErrorLog {
+  id          String   @id @default(cuid())
+  
+  // Error details
+  errorType   String   @map("error_type")
+  errorCode   String?  @map("error_code")
+  message     String
+  stack       String?
+  
+  // Context
+  source      String?  // agent_id, api_route, provider
+  userId      String?  @map("user_id")
+  sessionId   String?  @map("session_id")
+  taskId      String?  @map("task_id")
+  
+  // Request context
+  requestId   String?  @map("request_id")
+  userAgent   String?  @map("user_agent")
+  ipAddress   String?  @map("ip_address")
+  
+  // Additional data
+  metadata    Json?
+  
+  // Timestamps
+  timestamp   DateTime @default(now())
+  
+  @@index([errorType, timestamp])
+  @@index([userId, timestamp])
+  @@index([sessionId])
+  @@map("error_logs")
+}
+
+// ================================
+// CONFIGURATION & SETTINGS
+// ================================
+
+model AgentConfiguration {
+  id          String   @id @default(cuid())
+  
+  // Configuration metadata
+  name        String   @unique
+  description String?
+  version     String   @default("1.0")
+  
+  // Agent settings
+  agentType   String   @map("agent_type") // coordinator, code_analyzer, test_generator, etc.
+  provider    String   
+  model       String
+  
+  // AI parameters
+  temperature Float    @default(0.3)
+  maxTokens   Int      @default(4096) @map("max_tokens")
+  timeout     Int      @default(30000)
+  retries     Int      @default(3)
+  
+  // Configuration data
+  config      Json?
+  
+  // Status
+  isActive    Boolean  @default(true) @map("is_active")
+  isDefault   Boolean  @default(false) @map("is_default")
+  
+  // Timestamps
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  
+  @@index([agentType, isActive])
+  @@map("agent_configurations")
+}

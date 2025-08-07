@@ -1,0 +1,42 @@
+{
+  "name": "github_ai_agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:p1-performance": "tsx scripts/test-p1-performance.ts",
+    "test:p1-benchmark": "tsx scripts/test-p1-performance.ts 2>&1 | tee logs/p1-performance-$(date +%Y%m%d-%H%M%S).log"
+  },
+  "dependencies": {
+    "@auth/prisma-adapter": "2.10.0",
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "@modelcontextprotocol/server-github": "^2025.4.8",
+    "@monaco-editor/react": "^4.7.0",
+    "@prisma/client": "6.13.0",
+    "date-fns": "4.1.0",
+    "highlight.js": "^11.11.1",
+    "lz-string": "1.5.0",
+    "next": "15.4.3",
+    "next-auth": "5.0.0-beta.26",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/lz-string": "1.5.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.3",
+    "prisma": "6.13.0",
+    "tailwindcss": "^4",
+    "tsx": "4.19.2",
+    "typescript": "^5"
+  }
+}
